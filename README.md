@@ -3,7 +3,7 @@
   <img src="assets/hero-light.webp" width="100%" alt="Yuri Salise, with light splitting into colour across the wall behind them">
 </picture>
 
-### I build software with AI, then test it until I can explain every part.
+### I build software with AI, then test it before I ship it.
 
 I'm a final-year IT student in Bukidnon, Philippines. AI writes most of my first drafts. My work is what happens around them: deciding how the system should fit together, setting its limits, and trying to break it before anyone else does.
 
@@ -61,7 +61,7 @@ I'm a final-year IT student in Bukidnon, Philippines. AI writes most of my first
 1. **Understand.** Who uses it, what data moves through it, and where it can go wrong.
 2. **Direct.** AI drafts. I set the structure, the rules and the limits it works within.
 3. **Test.** Unit tests, browser tests, bad input and small screens.
-4. **Explain.** If I can't explain why a part works, it isn't finished.
+4. **Ship.** Fix what broke, run the tests again, and only then publish.
 
 ## With a team
 
