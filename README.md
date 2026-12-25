@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp">
-  <img src="assets/hero-light.webp" width="100%" alt="Yuri Salise, with light splitting into colour across the wall behind them">
+  <img src="assets/hero-light.webp" width="100%" alt="Yuri Salise, with blue light fanning across the wall behind them">
 </picture>
 
 ### I build software with AI, then test it before I ship it.
